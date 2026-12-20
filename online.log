@@ -1,0 +1,6 @@
+d k bits incl index 32 1 2465 match/overflow 1000 0 mean norm vs limit 0.3556 0.3679 hit vs limit [0.854 0.676 0.528] [0.8259 0.6351 0.5032]
+d k bits incl index 32 17 2465 match/overflow 1000 0 mean norm vs limit 0.3243 0.334 hit vs limit [0.89  0.729 0.582] [0.8656 0.6817 0.5458]
+d k bits incl index 128 1 14465 match/overflow 1000 0 mean norm vs limit 0.366 0.3679 hit vs limit [0.816 0.614 0.484] [0.8259 0.6351 0.5032]
+d k bits incl index 128 65 14465 match/overflow 1000 0 mean norm vs limit 0.3304 0.334 hit vs limit [0.869 0.69  0.565] [0.8656 0.6817 0.5458]
+d k bits incl index 256 1 32513 match/overflow 1000 0 mean norm vs limit 0.3669 0.3679 hit vs limit [0.83  0.606 0.473] [0.8259 0.6351 0.5032]
+d k bits incl index 256 129 32513 match/overflow 1000 0 mean norm vs limit 0.3328 0.334 hit vs limit [0.872 0.691 0.562] [0.8656 0.6817 0.5458]

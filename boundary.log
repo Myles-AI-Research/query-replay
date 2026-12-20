@@ -1,0 +1,29 @@
+zero r sigma fixed adaptive mixture 1 0.0 0.8748 0.8682 0.8706
+zero r sigma fixed adaptive mixture 1 0.2 0.8572 0.8483 0.8595
+zero r sigma fixed adaptive mixture 1 1.0 0.7602 0.7643 0.7642
+zero r sigma fixed adaptive mixture 2 0.0 0.6933 0.6875 0.6885
+zero r sigma fixed adaptive mixture 2 0.2 0.6468 0.6472 0.6444
+zero r sigma fixed adaptive mixture 2 1.0 0.4548 0.4717 0.4591
+zero r sigma fixed adaptive mixture 6 0.0 0.3543 0.3603 0.357
+zero r sigma fixed adaptive mixture 6 0.2 0.2698 0.2743 0.2605
+zero r sigma fixed adaptive mixture 6 1.0 0.144 0.144 0.143
+r1 749 / 750
+sign_1e-8 750 / 750
+r4 750 / 750
+r16 750 / 750
+noise_sigma0.002_xi0 750 / 750
+noise_sigma0.002_xi0.002 750 / 750
+noise_sigma0.002_xi0.02 397 / 750
+noise_sigma0.002_xi0.2 36 / 750
+noise_sigma0.1_xi0 750 / 750
+noise_sigma0.1_xi0.002 750 / 750
+noise_sigma0.1_xi0.02 398 / 750
+noise_sigma0.1_xi0.2 39 / 750
+noise_sigma1_xi0 750 / 750
+noise_sigma1_xi0.002 750 / 750
+noise_sigma1_xi0.02 268 / 750
+noise_sigma1_xi0.2 34 / 750
+fine_grid_0.01 750 / 750
+one_read_0.01 750 / 750
+fine_grid_1e-06 750 / 750
+one_read_1e-06 750 / 750

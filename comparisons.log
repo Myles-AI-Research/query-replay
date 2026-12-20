@@ -1,0 +1,67 @@
+seed 812509 N 512 clips by context {'0_tight': 512}
+full_ols med p90 hit 1.536786e-15 4.040109e-15 1
+d_exact med p90 hit 5.75939e-15 3.768652e-14 1
+0_wide med p90 hit 0.1433911 0.3649872 0.02734375
+0_tight med p90 hit 4.64224 22.25276 0.00390625
+0_split med p90 hit 0.0298667 0.0749665 0.1699219
+1_wide med p90 hit 0.1448278 0.3636082 0.02929688
+1_tight med p90 hit 0.02446691 0.06403231 0.2167969
+stat_rd16 med p90 hit 0.0213643 0.05985203 0.2480469
+stat_G16 med p90 hit 0.01956839 0.05009914 0.2695312
+stat_rd48 med p90 hit 0.01594473 0.04549548 0.3300781
+stat_G48 med p90 hit 0.009624161 0.02356772 0.5214844
+table med p90 hit 0.1142945 0.3203611 0.04882812
+random16 med p90 hit 0.1030203 0.2684372 0.06445312
+influence16 med p90 hit 0.07774408 0.2033929 0.08789062
+random48 med p90 hit 0.06158633 0.1606335 0.07226562
+influence48 med p90 hit 0.02731544 0.07135929 0.2265625
+influence16 beats random16 300
+influence16 beats 1_tight 110
+influence16 beats stat_rd16 100
+influence16 beats stat_G16 87
+wide center-only max change 0.016646666702888058
+seed 812510 N 512 clips by context {'0_tight': 512}
+full_ols med p90 hit 1.382757e-15 3.58864e-15 1
+d_exact med p90 hit 5.444331e-15 3.665083e-14 1
+0_wide med p90 hit 0.145764 0.3770343 0.03710938
+0_tight med p90 hit 5.088811 25.50132 0
+0_split med p90 hit 0.02940678 0.07920301 0.1757812
+1_wide med p90 hit 0.1487079 0.3764021 0.0390625
+1_tight med p90 hit 0.0244167 0.0595351 0.2070312
+stat_rd16 med p90 hit 0.02364394 0.05672475 0.2363281
+stat_G16 med p90 hit 0.02019795 0.04780412 0.2695312
+stat_rd48 med p90 hit 0.01606526 0.04181327 0.3105469
+stat_G48 med p90 hit 0.008632118 0.02403467 0.5566406
+table med p90 hit 0.1284601 0.3327387 0.05273438
+random16 med p90 hit 0.1070908 0.2838975 0.04101562
+influence16 med p90 hit 0.07625387 0.1987305 0.06445312
+random48 med p90 hit 0.06492088 0.1674191 0.08789062
+influence48 med p90 hit 0.02898796 0.06445251 0.1816406
+influence16 beats random16 330
+influence16 beats 1_tight 95
+influence16 beats stat_rd16 91
+influence16 beats stat_G16 80
+wide center-only max change 0.0188551250406295
+zero bits d r hit(.1) hit(sqrt(r/d)) 64 1 0.72652 0.78963
+zero bits d r hit(.1) hit(sqrt(r/d)) 64 2 0.54682 0.75207
+zero bits d r hit(.1) hit(sqrt(r/d)) 64 4 0.36485 0.72451
+zero bits d r hit(.1) hit(sqrt(r/d)) 64 16 0.16498 0.69239
+zero bits d r hit(.1) hit(sqrt(r/d)) 64 64 0.07994 0.68504
+zero bits d r hit(.1) hit(sqrt(r/d)) 256 1 0.90151 0.79134
+zero bits d r hit(.1) hit(sqrt(r/d)) 256 2 0.79935 0.75749
+zero bits d r hit(.1) hit(sqrt(r/d)) 256 4 0.63693 0.72907
+zero bits d r hit(.1) hit(sqrt(r/d)) 256 64 0.1588 0.68731
+zero bits d r hit(.1) hit(sqrt(r/d)) 256 256 0.08108 0.68422
+zero bits d r hit(.1) hit(sqrt(r/d)) 1024 1 0.98395 0.78989
+zero bits d r hit(.1) hit(sqrt(r/d)) 1024 2 0.95955 0.75491
+zero bits d r hit(.1) hit(sqrt(r/d)) 1024 4 0.89574 0.7299
+zero bits d r hit(.1) hit(sqrt(r/d)) 1024 256 0.16089 0.68273
+zero bits d r hit(.1) hit(sqrt(r/d)) 1024 1024 0.08008 0.68367
+matrix residual mse d r empirical predicted 24 1 0.04161564959204001 0.041666666666666664
+two-point hit guessed vs midpoint at .01 0.5403333333333333 0.123
+matrix residual mse d r empirical predicted 24 2 0.08581523892143358 0.08333333333333333
+matrix residual mse d r empirical predicted 24 6 0.2579349652557407 0.25
+copy limit 0.5 0.9544997361036417
+copy limit 1 0.6826894921370857
+copy limit 2 0.3829249225480261
+copy limit 4 0.19741265136584743

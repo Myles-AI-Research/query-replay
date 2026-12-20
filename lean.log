@@ -1,0 +1,27 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Paths.lean
+'ReRead.replay' depends on axioms: [propext]
+'ReRead.fiber' depends on axioms: [propext]
+'ReRead.padded' depends on axioms: [propext]
+Bounds.lean
+'Replay.rowStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.accumulation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.secondFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.perturbedFit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.endgame' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replay.lean
+'Replay.makeFan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.twoPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.twoCopies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.noReplay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.capSup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.cancelAnswer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.chain_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.fan_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Replay.adaptive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked 22 declarations

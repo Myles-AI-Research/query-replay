@@ -1,0 +1,181 @@
+[[2048 2048 2048   12]
+ [2048 1958 1958   16]
+ [2048 1431 1431   20]
+ [2048  794  794   14]
+ [2048  417  417   10]
+ [2045  117  117   13]
+ [   9   19   19   19]]
+[[2048 2048 2048   14]
+ [2048 1947 1947   10]
+ [2048 1376 1376   10]
+ [2048  764  764    9]
+ [2048  370  370   11]
+ [2044  102  102   17]
+ [  14   15   15   15]]
+[[4096 4096 4096   26]
+ [4096 3905 3905   26]
+ [4096 2807 2807   30]
+ [4096 1558 1558   23]
+ [4096  787  787   21]
+ [4089  219  219   30]
+ [  23   34   34   34]]
+d=16, n=32, b=3, N=256, total=1888, Gram_bits=12, overflow=0, clipped_center=1
+sketch           median=0.125156 q90=0.329827 hit_0.01=11
+gram             median=0.0272236 q90=0.0808318 hit_0.01=53
+centered         median=0.0113554 q90=0.0313192 hit_0.01=116
+gram+random4     median=0.018646 q90=0.0679116 hit_0.01=77
+gram+plain4      median=0.0268337 q90=0.0750624 hit_0.01=58
+center+plain4    median=0.0117153 q90=0.0286754 hit_0.01=116
+random4          median=0.120938 q90=0.292133 hit_0.01=10
+dot4             median=0.0956748 q90=0.230619 hit_0.01=14
+influence4       median=0.0689878 q90=0.202646 hit_0.01=21
+gram+random12    median=0.00974546 q90=0.0397665 hit_0.01=130
+gram+plain12     median=0.0173753 q90=0.0596393 hit_0.01=73
+center+plain12   median=0.00670089 q90=0.0246096 hit_0.01=157
+random12         median=0.0627898 q90=0.161162 hit_0.01=19
+dot12            median=0.0460029 q90=0.128307 hit_0.01=26
+influence12      median=0.0224815 q90=0.0716316 hit_0.01=67
+d_reads          median=9.35565e-16 q90=5.13912e-15 hit_0.01=256
+influence beats random at k=d/4: 171
+wins vs Gram / Gram+plain / centered / center+plain / dot / random: 4 57 60 30 30 162 171
+wins vs Gram / Gram+plain / centered / center+plain / dot / random: 12 142 111 76 58 182 198
+d=16, n=32, b=5, N=256, total=2976, Gram_bits=19, overflow=0, clipped_center=1
+sketch           median=0.0355873 q90=0.0937217 hit_0.01=45
+gram             median=0.000209068 q90=0.000746661 hit_0.01=256
+centered         median=8.24093e-05 q90=0.000212459 hit_0.01=255
+gram+random4     median=0.000182828 q90=0.000633401 hit_0.01=256
+gram+plain4      median=0.00022207 q90=0.000666411 hit_0.01=256
+center+plain4    median=7.14384e-05 q90=0.000205917 hit_0.01=255
+random4          median=0.0322249 q90=0.0778607 hit_0.01=51
+dot4             median=0.0245695 q90=0.0710883 hit_0.01=54
+influence4       median=0.020937 q90=0.058946 hit_0.01=64
+gram+random12    median=8.80129e-05 q90=0.000289375 hit_0.01=256
+gram+plain12     median=0.000140847 q90=0.000527789 hit_0.01=256
+center+plain12   median=5.1359e-05 q90=0.000162099 hit_0.01=255
+random12         median=0.0163609 q90=0.0470644 hit_0.01=88
+dot12            median=0.0131526 q90=0.0330519 hit_0.01=104
+influence12      median=0.00610035 q90=0.0188808 hit_0.01=172
+d_reads          median=9.35565e-16 q90=5.13912e-15 hit_0.01=256
+influence beats random at k=d/4: 162
+wins vs Gram / Gram+plain / centered / center+plain / dot / random: 4 4 3 1 1 146 162
+wins vs Gram / Gram+plain / centered / center+plain / dot / random: 12 8 6 4 3 174 179
+d=32, n=64, b=3, N=256, total=6848, Gram_bits=12, overflow=0, clipped_center=0
+sketch           median=0.143222 q90=0.344513 hit_0.01=10
+gram             median=0.0637329 q90=0.174646 hit_0.01=19
+centered         median=0.013895 q90=0.0417076 hit_0.01=93
+gram+random8     median=0.0485324 q90=0.137455 hit_0.01=27
+gram+plain8      median=0.0592449 q90=0.163374 hit_0.01=21
+center+plain8    median=0.0141219 q90=0.0388515 hit_0.01=98
+random8          median=0.119057 q90=0.306938 hit_0.01=11
+dot8             median=0.101946 q90=0.233617 hit_0.01=15
+influence8       median=0.0688601 q90=0.188193 hit_0.01=26
+gram+random24    median=0.024857 q90=0.0795412 hit_0.01=60
+gram+plain24     median=0.0500645 q90=0.123818 hit_0.01=27
+center+plain24   median=0.0107826 q90=0.0316177 hit_0.01=119
+random24         median=0.0594096 q90=0.18832 hit_0.01=26
+dot24            median=0.0450101 q90=0.129767 hit_0.01=32
+influence24      median=0.0289467 q90=0.0746403 hit_0.01=47
+d_reads          median=2.21724e-15 q90=1.0508e-14 hit_0.01=256
+influence beats random at k=d/4: 171
+wins vs Gram / Gram+plain / centered / center+plain / dot / random: 8 119 120 41 39 166 171
+wins vs Gram / Gram+plain / centered / center+plain / dot / random: 24 187 168 84 71 165 179
+d=32, n=64, b=5, N=256, total=11072, Gram_bits=19, overflow=0, clipped_center=0
+sketch           median=0.0420216 q90=0.0933581 hit_0.01=37
+gram             median=0.000506883 q90=0.00151292 hit_0.01=256
+centered         median=0.000125699 q90=0.000317197 hit_0.01=256
+gram+random8     median=0.000399727 q90=0.00117895 hit_0.01=256
+gram+plain8      median=0.000457911 q90=0.00136798 hit_0.01=256
+center+plain8    median=0.000117731 q90=0.000306992 hit_0.01=256
+random8          median=0.0333281 q90=0.0793642 hit_0.01=45
+dot8             median=0.0280647 q90=0.0682834 hit_0.01=34
+influence8       median=0.0246439 q90=0.060764 hit_0.01=53
+gram+random24    median=0.000200749 q90=0.000494058 hit_0.01=256
+gram+plain24     median=0.000372585 q90=0.000949352 hit_0.01=256
+center+plain24   median=9.69785e-05 q90=0.000228301 hit_0.01=256
+random24         median=0.0186374 q90=0.0554179 hit_0.01=72
+dot24            median=0.0156536 q90=0.0409634 hit_0.01=81
+influence24      median=0.00769685 q90=0.0182761 hit_0.01=160
+d_reads          median=2.21724e-15 q90=1.0508e-14 hit_0.01=256
+influence beats random at k=d/4: 154
+wins vs Gram / Gram+plain / centered / center+plain / dot / random: 8 5 3 1 0 138 154
+wins vs Gram / Gram+plain / centered / center+plain / dot / random: 24 8 6 4 3 187 197
+d=64, n=128, b=3, N=256, total=25984, Gram_bits=12, overflow=0, clipped_center=0
+sketch           median=0.148233 q90=0.363453 hit_0.01=5
+gram             median=0.143192 q90=0.322008 hit_0.01=2
+centered         median=0.0259998 q90=0.0629656 hit_0.01=56
+gram+random16    median=0.11153 q90=0.253822 hit_0.01=18
+gram+plain16     median=0.135804 q90=0.30669 hit_0.01=10
+center+plain16   median=0.0240405 q90=0.0631726 hit_0.01=61
+random16         median=0.126769 q90=0.318211 hit_0.01=8
+dot16            median=0.108802 q90=0.256446 hit_0.01=8
+influence16      median=0.0796094 q90=0.206571 hit_0.01=16
+gram+random48    median=0.0491307 q90=0.131356 hit_0.01=28
+gram+plain48     median=0.0924864 q90=0.248878 hit_0.01=16
+center+plain48   median=0.0161554 q90=0.0432661 hit_0.01=89
+random48         median=0.0771108 q90=0.171869 hit_0.01=17
+dot48            median=0.0419351 q90=0.122361 hit_0.01=22
+influence48      median=0.0275344 q90=0.0747011 hit_0.01=49
+d_reads          median=5.10828e-15 q90=3.23897e-14 hit_0.01=256
+influence beats random at k=d/4: 162
+wins vs Gram / Gram+plain / centered / center+plain / dot / random: 16 165 162 51 47 154 162
+wins vs Gram / Gram+plain / centered / center+plain / dot / random: 48 226 201 121 91 168 195
+d=64, n=128, b=5, N=256, total=42624, Gram_bits=19, overflow=0, clipped_center=0
+sketch           median=0.0484355 q90=0.105695 hit_0.01=20
+gram             median=0.00103674 q90=0.00263918 hit_0.01=256
+centered         median=0.000195455 q90=0.000469748 hit_0.01=256
+gram+random16    median=0.000924849 q90=0.00209313 hit_0.01=256
+gram+plain16     median=0.0010054 q90=0.00264863 hit_0.01=256
+center+plain16   median=0.000174576 q90=0.000454623 hit_0.01=256
+random16         median=0.0400957 q90=0.0883427 hit_0.01=33
+dot16            median=0.0302455 q90=0.0746512 hit_0.01=51
+influence16      median=0.0219074 q90=0.0542284 hit_0.01=63
+gram+random48    median=0.000476093 q90=0.00115702 hit_0.01=256
+gram+plain48     median=0.000685453 q90=0.00205883 hit_0.01=256
+center+plain48   median=0.000133778 q90=0.000322682 hit_0.01=256
+random48         median=0.0222988 q90=0.0530181 hit_0.01=63
+dot48            median=0.0142583 q90=0.0417379 hit_0.01=88
+influence48      median=0.00662657 q90=0.0182599 hit_0.01=161
+d_reads          median=5.10828e-15 q90=3.23897e-14 hit_0.01=256
+influence beats random at k=d/4: 180
+wins vs Gram / Gram+plain / centered / center+plain / dot / random: 16 11 10 2 2 157 180
+wins vs Gram / Gram+plain / centered / center+plain / dot / random: 48 24 20 4 2 181 205
+d=64, n=128, b=3, N=256, total=25984, Gram_bits=12, overflow=0, clipped_center=0
+sketch           median=0.122278 q90=0.307833 hit_0.01=15
+gram             median=0.149149 q90=0.362003 hit_0.01=13
+centered         median=0.0241991 q90=0.059315 hit_0.01=48
+gram+random16    median=0.107683 q90=0.275205 hit_0.01=7
+gram+plain16     median=0.133039 q90=0.335155 hit_0.01=6
+center+plain16   median=0.024742 q90=0.0589847 hit_0.01=50
+random16         median=0.119316 q90=0.268424 hit_0.01=11
+dot16            median=0.100358 q90=0.232418 hit_0.01=13
+influence16      median=0.0850427 q90=0.19623 hit_0.01=11
+gram+random48    median=0.0528311 q90=0.14 hit_0.01=30
+gram+plain48     median=0.0959849 q90=0.259835 hit_0.01=18
+center+plain48   median=0.018563 q90=0.0439929 hit_0.01=75
+random48         median=0.0741482 q90=0.172589 hit_0.01=20
+dot48            median=0.0560321 q90=0.12929 hit_0.01=28
+influence48      median=0.0293405 q90=0.0675935 hit_0.01=45
+d_reads          median=4.41747e-15 q90=2.45018e-14 hit_0.01=256
+influence beats random at k=d/4: 155
+wins vs Gram / Gram+plain / centered / center+plain / dot / random: 16 175 165 43 39 142 155
+wins vs Gram / Gram+plain / centered / center+plain / dot / random: 48 224 200 119 96 178 196
+d=64, n=128, b=5, N=256, total=42624, Gram_bits=19, overflow=0, clipped_center=0
+sketch           median=0.0418546 q90=0.104592 hit_0.01=24
+gram             median=0.00118484 q90=0.00281439 hit_0.01=256
+centered         median=0.000192544 q90=0.000480864 hit_0.01=256
+gram+random16    median=0.000890913 q90=0.00212931 hit_0.01=256
+gram+plain16     median=0.00118074 q90=0.00252372 hit_0.01=256
+center+plain16   median=0.000176285 q90=0.000449603 hit_0.01=256
+random16         median=0.033925 q90=0.0922207 hit_0.01=43
+dot16            median=0.030187 q90=0.0789754 hit_0.01=54
+influence16      median=0.026751 q90=0.0578142 hit_0.01=58
+gram+random48    median=0.000443522 q90=0.00118462 hit_0.01=256
+gram+plain48     median=0.000876596 q90=0.00195275 hit_0.01=256
+center+plain48   median=0.000127988 q90=0.000308855 hit_0.01=256
+random48         median=0.0231153 q90=0.0532242 hit_0.01=62
+dot48            median=0.0163259 q90=0.0397133 hit_0.01=70
+influence48      median=0.00648369 q90=0.0179599 hit_0.01=165
+d_reads          median=4.41747e-15 q90=2.45018e-14 hit_0.01=256
+influence beats random at k=d/4: 164
+wins vs Gram / Gram+plain / centered / center+plain / dot / random: 16 8 8 2 2 146 164
+wins vs Gram / Gram+plain / centered / center+plain / dot / random: 48 27 18 6 5 195 205
