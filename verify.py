@@ -26,22 +26,49 @@ def check():
     assert 'median=0.0796094' in a and 'median=0.0259998' in a
     print('Stored pilot and summary verified')
 def rebuild():
-    import typst,pypdf
+    from get_style import obtain
+    from pypdf import PdfReader
     with tempfile.TemporaryDirectory() as tmp:
-        dir=Path(tmp)
-        for name in ['figure.py','comparisons.log','paper.typ']:
-            shutil.copy2(name,dir/name)
-        run(str(dir/'figure.py'))
-        out=dir/'paper.pdf'
-        typst.compile(str(dir/'paper.typ'),output=str(out))
-        for path in [out,Path('paper.pdf')]:
-            pdf=pypdf.PdfReader(path)
-            assert not pdf.metadata.author
-            assert len(pdf.pages)==15
+        folder=Path(tmp)
+        for name in ('build.py','check_pdf.py','paper.tex','figure.py','comparisons.log','pilot.log'):
+            shutil.copyfile(name,folder/name)
+        style=Path('jmlr2e.sty')
+        if style.exists():
+            shutil.copyfile(style,folder/style.name)
+        elif '--cached' in sys.argv:
+            raise SystemExit("Supply the pinned jmlr2e.sty before using --cached.")
+        obtain(folder)
+        def call(name,*args):
+            subprocess.run([sys.executable,'-B',name,*args],cwd=folder,check=True)
+        call('figure.py')
+        assert (folder/'contrast.pdf').read_bytes()==Path('contrast.pdf').read_bytes(), 'Check ReportLab version and figure inputs'
+        call('build.py',*(['--cached'] if '--cached' in sys.argv else []))
+        call('check_pdf.py')
+        def inspect(path):
+            pdf=PdfReader(path)
+            assert not pdf.metadata.author and len(pdf.pages)==14
             text=' '.join(p.extract_text() for p in pdf.pages)
             assert 'Anonymous' not in text and not re.search('[\u4e00-\u9fff]',text)
-            assert 'Theorem 1.' in text and 'Proposition 7.' in text
-        print('Rebuilt PDF verified. Byte equality',out.read_bytes()==Path('paper.pdf').read_bytes())
+            assert '??' not in text
+            for i,name in enumerate(['Theorem','Lemma','Lemma','Lemma','Theorem','Proposition','Proposition'],1):
+                assert name+' '+str(i) in text and 'theorem.'+str(i) in pdf.named_destinations
+            assert all('section.'+str(i) in pdf.named_destinations for i in range(1,14))
+            assert all(k in pdf.named_destinations for k in ('figure.1','table.1','equation.4.1','equation.4.2'))
+            urls=set()
+            for p in pdf.pages:
+                for ref in p.get('/Annots',[]):
+                    obj=ref.get_object()
+                    action=obj.get('/A',{})
+                    if '/URI' in action:
+                        urls.add(action['/URI'])
+                    dest=action.get('/D') or obj.get('/Dest')
+                    if isinstance(dest,str):
+                        assert dest in pdf.named_destinations,dest
+            assert urls==set(re.findall(r'\\href\{([^}]+)\}',read('paper.tex')))
+            return text
+        out=folder/'paper.pdf'
+        assert inspect(out)==inspect(Path('paper.pdf')), 'Extracted text differs'
+        print('Rebuilt figure, paper text, links and numbering verified. PDF byte equality:',out.read_bytes()==Path('paper.pdf').read_bytes())
 def full():
     for name in ['binning','boundary','online','pilot','comparisons','aliases']:
         actual=run(name+'.py').strip()
