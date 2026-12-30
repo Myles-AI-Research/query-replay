@@ -4,7 +4,7 @@ A learner sees examples of an unfamiliar pricing rule. After reading them once, 
 
 For a Gaussian linear rule at high precision, reopening even a fixed fraction below the feature dimension still leaves a quadratic memory cost. One exact lookup can nevertheless save the cost of retaining very precise old labels. [Read the paper](paper.pdf) or inspect the [LaTeX source](paper.tex). The proof extends [OpenAI's vector-recovery bound](PROOFS.md#where-the-imported-mathematical-result-lives) to one scalar answer after adaptive reads.
 
-Version 1.0.1 uses the JMLR preprint style and adds a [reproducible LaTeX build](BUILD.md). The mathematical claims, section and theorem numbers, experiments and Lean coverage are unchanged. The [original release](https://github.com/Myles-Li/query-replay/releases/tag/v1.0.0) preserves the earlier PDF and exact Typst build inputs. [paper.typ](paper.typ) stays here for older links.
+Version 1.0.1 uses the JMLR preprint style and adds a [reproducible LaTeX build](BUILD.md). The mathematical claims, section and theorem numbers, experiments and Lean coverage are unchanged. The [original release](https://github.com/Myles-AI-Research/query-replay/releases/tag/v1.0.0) preserves the earlier PDF and exact Typst build inputs. [paper.typ](paper.typ) stays here for older links.
 
 ## Result
 
@@ -58,7 +58,7 @@ If lean is on PATH with the matching LEAN_PATH, run `python -B check_lean.py` he
 
 ## Attribution and terms
 
-Suggested citation — *One Prediction After a Single Pass. Memory Limits with Adaptive Access to Raw Examples*, Query-Replay, [version 1.0.1](https://github.com/Myles-Li/query-replay/releases/tag/v1.0.1), 2026, [paper](paper.pdf). OpenAI Codex assisted with mathematics, software and writing. This is a research note without external peer review.
+Suggested citation — *One Prediction After a Single Pass. Memory Limits with Adaptive Access to Raw Examples*, Query-Replay, [version 1.0.1](https://github.com/Myles-AI-Research/query-replay/releases/tag/v1.0.1), 2026, [paper](paper.pdf). OpenAI Codex assisted with mathematics, software and writing. This is a research note without external peer review.
 
 - Original Python and Lean files and runnable command snippets are under the [MIT License](LICENSE). Preserve the notice and license in copies and substantial portions.
 - Original manuscript, LaTeX and historical Typst manuscript content, figure, documentation and original presentation of synthetic results are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit the title and version, link the source and license, preserve notices and identify modifications. Raw facts, hashes and diagnostics are supplied for verification without an exclusive claim.
