@@ -22,4 +22,4 @@ python -B check_pdf.py
 
 The style helper checks the pinned SHA-256 before writing a missing file and never overwrites an existing one. Tectonic may fetch missing TeX components on the first run. With the style in place and the cache populated, use `python -B build.py --cached` or `python -B verify.py --paper --cached` offline. Compilation uses an isolated build directory. Inspect the rendered pages for formula breaks, figures and citations. The checks cannot establish mathematical correctness.
 
-The [version 1.0.0 archive](https://github.com/Myles-Li/query-replay/releases/tag/v1.0.0) includes the original Typst toolchain instructions, figure and checksums. Use that version for historical reproduction.
+The [version 1.0.0 archive](https://github.com/Myles-AI-Research/query-replay/releases/tag/v1.0.0) includes the original Typst toolchain instructions, figure and checksums. Use that version for historical reproduction.
