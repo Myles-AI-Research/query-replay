@@ -1,5 +1,7 @@
 # One prediction after a single pass
 
+[简体中文](README.zh.md)
+
 A learner sees examples of an unfamiliar pricing rule. After reading them once, it gets one new order. It may reopen several old orders of its choice. How much must it have kept to price the changes accurately?
 
 For a Gaussian linear rule at high precision, reopening even a fixed fraction below the feature dimension still leaves a quadratic memory cost. One exact lookup can nevertheless save the cost of retaining very precise old labels. [Read the paper](paper.pdf) or inspect the [LaTeX source](paper.tex). The proof extends [OpenAI's vector-recovery bound](PROOFS.md#where-the-imported-mathematical-result-lives) to one scalar answer after adaptive reads.
